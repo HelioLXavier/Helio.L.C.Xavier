@@ -1,2 +1,2 @@
 # Helio.L.C.Xavier
-Connectado a acabo.
+Connectado a cabo.
